@@ -8,7 +8,7 @@ body {
 
 header {
   letter-spacing: 4px;
-  font-family: Verdana
+  font-family: Verdana;
 }
 
 .logo {
@@ -56,6 +56,13 @@ header {
   text-align: center;
 }
 
+h1,
+h2,
+h3 {
+  font-family: "Segoe UI";
+  font-size: 1.35rem;
+}
+
 h1 {
   position: absolute;
   top: 50%;
@@ -68,71 +75,110 @@ h1 {
 h1 .logo-highlight {
   background-color: #000000a6;
   padding: 10px 12px;
-  color: rgba(255, 255, 255, 0.90);
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .grid-home {
-    display: grid;
-    grid-template: repeat(2, auto) / repeat(4, 25%);
-    gap: 15px;
-    margin: 16px;
-    width: 95%;
+  display: grid;
+  grid-template: repeat(2, auto) / repeat(4, 25%);
+  gap: 15px;
+  margin: 16px;
+  width: 95%;
 }
 
 main {
-    padding: 8px 16px;
-    font-size: 0.85rem;
+  padding: 8px 16px;
+  font-size: 0.85rem;
 }
 
 h2 {
-    padding: 16px 0px;
-    margin: 42px 16px;
-    font-size: 1.35rem;
-    font-weight: normal;
-    border-bottom: 1px solid lightgray;
-    font-family: "Segoe UI";
+  padding: 16px 0px;
+  margin: 42px 16px;
+  font-weight: normal;
+  border-bottom: 1px solid lightgray;
 }
 
 .homeImg {
-    position: relative;
+  position: relative;
 }
 
 .homespn {
-    position: absolute;
-    top:0;
-    left: 0;
-    padding: 8px 16px;
-    background-color: black;
-    color: white;
-    z-index: 1;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 8px 16px;
+  background-color: black;
+  color: white;
+  z-index: 1;
 }
 
 .p-about {
-    margin: -32px 16px 32px 16px;
+  margin: -32px 16px 32px 16px;
 }
 
 .grid-people {
-    display: grid;
-    grid-template: auto / repeat(4, 1fr);
+  display: grid;
+  grid-template: auto / repeat(4, 1fr);
+  padding: 15px 8px 0;
 }
 
-@media screen and (max-width: 990px){
-    .grid-home {
-    grid-template: repeat(4, auto) / repeat(2, 50%) ;
-
+.people-cards {
+  padding: 0px 8px 16px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 16px;
 }
-    
+
+.people-cards img {
+  filter: grayscale(80%);
 }
 
-@media screen and (max-width: 600px){
-    .top-nav {
-        display: none;
-    }
-    .h1-name {
-        display: none;
-    }
-    
-    .grid-home {
-    grid-template:repeat(8, auto) / 100%;
+h3 {
+  font-weight: normal;
+  margin: 10px 0;
+}
 
+.position {
+  margin: 15px 0;
+  color: grey;
+}
+
+.position + p {
+  margin: 15px 0;
+}
+
+.contbtn {
+  border: none;
+  padding: 8px 16px;
+}
+
+.contbtn:hover {
+    background-color: grey;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 990px) {
+  .grid-home {
+    grid-template: repeat(4, auto) / repeat(2, 50%);
+  }
+  .grid-people {
+    grid-template: repeat(2, auto) / repeat(2, 50%);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .top-nav {
+    display: none;
+  }
+  .h1-name {
+    display: none;
+  }
+
+  .grid-home {
+    grid-template: repeat(8, auto) / 100%;
+  }
+
+  .grid-people {
+    grid-template: repeat(8, auto) / 100%;
+  }
 }
