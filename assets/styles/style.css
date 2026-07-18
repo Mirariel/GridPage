@@ -3,11 +3,12 @@ html {
 }
 
 body {
-  font-family: Verdana, Helvetica, sans-serif;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
 }
 
 header {
   letter-spacing: 4px;
+  font-family: Verdana
 }
 
 .logo {
@@ -52,6 +53,7 @@ header {
 
 .header-img-box {
   position: relative;
+  text-align: center;
 }
 
 h1 {
@@ -66,4 +68,60 @@ h1 {
 h1 .logo-highlight {
   background-color: #000000a6;
   padding: 10px 12px;
+  color: rgba(255, 255, 255, 0.90);
+}
+
+.grid-home {
+    display: grid;
+    grid-template: repeat(2, auto) / repeat(4, 25%);
+    gap: 15px;
+    margin: 16px;
+}
+
+.projects {
+    padding: 8px 16px;
+}
+
+h2 {
+    padding: 16px 0px;
+    margin: 42px 16px;
+    font-size: 1.35rem;
+    font-weight: normal;
+    border-bottom: 1px solid lightgray;
+}
+
+.homeImg {
+    position: relative;
+}
+
+.homespn {
+    position: absolute;
+    top:0;
+    left: 0;
+    padding: 8px 16px;
+    background-color: black;
+    color: white;
+    z-index: 1;
+}
+
+
+@media screen and (max-width: 990px){
+    .grid-home {
+    grid-template: repeat(4, auto) / repeat(2, 50%) ;
+
+}
+    
+}
+
+@media screen and (max-width: 600px){
+    .top-nav {
+        display: none;
+    }
+    .h1-name {
+        display: none;
+    }
+    
+    .grid-home {
+    grid-template:repeat(8, auto) / 100%;
+
 }
