@@ -4,6 +4,7 @@ html {
 
 body {
   font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 0.85rem;
 }
 
 header {
@@ -33,7 +34,6 @@ header {
   justify-content: space-between;
   padding: 8px 15px;
   align-items: center;
-  font-size: 0.85rem;
   position: fixed;
   z-index: 2;
   background-color: white;
@@ -91,7 +91,6 @@ h1 .logo-highlight {
 main {
 
   padding: 8px 16px;
-  font-size: 0.85rem;
   max-width: 1500px;
   margin: 0 auto;
 }
@@ -214,6 +213,21 @@ h3 {
   width: 100%;
   height: auto;
   padding: 0 16px;
+}
+
+footer {
+  padding: 16px 0;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+.footer-p {
+  margin: 15px 0;
+}
+
+.footer-p a{
+  text-decoration: underline;
 }
 
 @media screen and (max-width: 600px) {
